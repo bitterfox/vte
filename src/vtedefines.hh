@@ -93,7 +93,7 @@
 
 #define VTE_FONT_SCALE_MIN (.25)
 #define VTE_FONT_SCALE_MAX (4.)
-#define VTE_CELL_SCALE_MIN (1.)
+#define VTE_CELL_SCALE_MIN (.25)
 #define VTE_CELL_SCALE_MAX (2.)
 
 /* Minimum time between two beeps (µs) */
